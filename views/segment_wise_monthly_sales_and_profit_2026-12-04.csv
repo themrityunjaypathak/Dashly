@@ -1,0 +1,37 @@
+segment,month_name,total_sales,total_profit
+Corporate,Oct,534992.0,91221.0
+Home Office,Jul,340198.0,59492.0
+Consumer,Jul,797520.0,140552.0
+Corporate,Mar,525319.0,88875.0
+Consumer,Nov,787282.0,137957.0
+Home Office,Aug,267576.0,46532.0
+Consumer,Aug,863357.0,159324.0
+Corporate,Aug,477618.0,85490.0
+Home Office,Apr,281644.0,50113.0
+Consumer,Jun,844943.0,149125.0
+Consumer,May,879788.0,155143.0
+Home Office,Sep,266877.0,45955.0
+Corporate,Jul,491165.0,87229.0
+Corporate,Dec,591387.0,107835.0
+Corporate,May,511368.0,90755.0
+Corporate,Apr,532396.0,91438.0
+Home Office,May,330255.0,60264.0
+Home Office,Jan,331344.0,58620.0
+Home Office,Jun,290245.0,51675.0
+Consumer,Sep,861616.0,149744.0
+Home Office,Mar,351893.0,57522.0
+Consumer,Apr,837856.0,149377.0
+Home Office,Nov,300610.0,52168.0
+Home Office,Oct,317726.0,55508.0
+Consumer,Dec,919061.0,160536.0
+Corporate,Nov,550115.0,95567.0
+Corporate,Sep,475476.0,84232.0
+Corporate,Feb,486250.0,82754.0
+Home Office,Feb,284037.0,50183.0
+Consumer,Mar,882517.0,151356.0
+Consumer,Oct,870837.0,151037.0
+Corporate,Jan,563129.0,99810.0
+Consumer,Jan,848612.0,154433.0
+Corporate,Jun,484013.0,86833.0
+Home Office,Dec,301737.0,50926.0
+Consumer,Feb,768088.0,136393.0
