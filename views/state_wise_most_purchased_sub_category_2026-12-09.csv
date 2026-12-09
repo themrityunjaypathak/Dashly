@@ -17,13 +17,13 @@ Alabama,Supplies,16,15
 Alabama,Copiers,16,15
 Alabama,Machines,11,17
 Arizona,Paper,744,1
-Arizona,Binders,640,2
-Arizona,Furnishings,544,3
+Arizona,Binders,642,2
+Arizona,Furnishings,547,3
 Arizona,Phones,517,4
-Arizona,Art,451,5
-Arizona,Accessories,428,6
+Arizona,Art,453,5
+Arizona,Accessories,431,6
 Arizona,Storage,318,7
-Arizona,Appliances,263,8
+Arizona,Appliances,265,8
 Arizona,Labels,232,9
 Arizona,Chairs,225,10
 Arizona,Envelopes,159,11
@@ -49,28 +49,28 @@ Arkansas,Envelopes,16,13
 Arkansas,Machines,12,14
 Arkansas,Supplies,7,15
 Arkansas,Bookcases,6,16
-California,Paper,5638,1
-California,Binders,4151,2
-California,Phones,3898,3
+California,Paper,5645,1
+California,Binders,4166,2
+California,Phones,3914,3
 California,Furnishings,3668,4
 California,Art,3350,5
-California,Accessories,3015,6
-California,Storage,2695,7
+California,Accessories,3027,6
+California,Storage,2698,7
 California,Appliances,2069,8
-California,Chairs,1801,9
-California,Labels,1434,10
+California,Chairs,1804,9
+California,Labels,1435,10
 California,Machines,1354,11
 California,Tables,1183,12
-California,Envelopes,1153,13
-California,Bookcases,1029,14
+California,Envelopes,1157,13
+California,Bookcases,1038,14
 California,Fasteners,905,15
-California,Supplies,792,16
+California,Supplies,794,16
 California,Copiers,268,17
-Colorado,Paper,604,1
+Colorado,Paper,605,1
 Colorado,Binders,568,2
 Colorado,Furnishings,497,3
 Colorado,Phones,440,4
-Colorado,Art,429,5
+Colorado,Art,438,5
 Colorado,Storage,383,6
 Colorado,Accessories,378,7
 Colorado,Appliances,239,8
@@ -151,13 +151,13 @@ Florida,Bookcases,162,16
 Florida,Copiers,21,17
 Georgia,Paper,417,1
 Georgia,Binders,348,2
-Georgia,Phones,309,3
+Georgia,Phones,310,3
 Georgia,Furnishings,290,4
-Georgia,Art,252,5
+Georgia,Art,254,5
 Georgia,Storage,168,6
 Georgia,Chairs,165,7
 Georgia,Accessories,164,8
-Georgia,Appliances,143,9
+Georgia,Appliances,150,9
 Georgia,Tables,119,10
 Georgia,Machines,96,11
 Georgia,Labels,85,12
@@ -167,7 +167,7 @@ Georgia,Fasteners,51,15
 Georgia,Supplies,50,16
 Georgia,Copiers,8,17
 Illinois,Paper,1440,1
-Illinois,Binders,1010,2
+Illinois,Binders,1012,2
 Illinois,Phones,860,3
 Illinois,Furnishings,851,4
 Illinois,Accessories,768,5
@@ -175,7 +175,7 @@ Illinois,Art,706,6
 Illinois,Storage,639,7
 Illinois,Appliances,482,8
 Illinois,Chairs,431,9
-Illinois,Labels,387,10
+Illinois,Labels,389,10
 Illinois,Machines,369,11
 Illinois,Tables,294,12
 Illinois,Bookcases,272,13
@@ -444,21 +444,21 @@ New Mexico,Fasteners,10,12
 New Mexico,Tables,9,13
 New Mexico,Labels,8,14
 New Mexico,Envelopes,5,15
-New Mexico,Copiers,3,16
 New Mexico,Bookcases,3,16
-New York,Paper,2651,1
-New York,Binders,2297,2
-New York,Phones,1962,3
-New York,Furnishings,1961,4
+New Mexico,Copiers,3,16
+New York,Paper,2654,1
+New York,Binders,2301,2
+New York,Furnishings,1969,3
+New York,Phones,1962,4
 New York,Art,1747,5
 New York,Accessories,1619,6
-New York,Storage,1308,7
+New York,Storage,1323,7
 New York,Chairs,947,8
 New York,Appliances,888,9
 New York,Labels,766,10
 New York,Machines,627,11
-New York,Tables,543,12
-New York,Bookcases,526,13
+New York,Tables,548,12
+New York,Bookcases,527,13
 New York,Envelopes,486,14
 New York,Fasteners,447,15
 New York,Supplies,350,16
@@ -466,7 +466,7 @@ New York,Copiers,95,17
 North Carolina,Paper,881,1
 North Carolina,Binders,670,2
 North Carolina,Phones,629,3
-North Carolina,Art,583,4
+North Carolina,Art,589,4
 North Carolina,Furnishings,532,5
 North Carolina,Accessories,431,6
 North Carolina,Storage,419,7
@@ -480,12 +480,12 @@ North Carolina,Bookcases,159,14
 North Carolina,Fasteners,146,15
 North Carolina,Supplies,122,16
 North Carolina,Copiers,29,17
-Ohio,Paper,1474,1
+Ohio,Paper,1481,1
 Ohio,Phones,1113,2
 Ohio,Binders,1097,3
 Ohio,Furnishings,1036,4
 Ohio,Art,832,5
-Ohio,Accessories,726,6
+Ohio,Accessories,732,6
 Ohio,Storage,630,7
 Ohio,Appliances,523,8
 Ohio,Chairs,392,9
@@ -530,14 +530,14 @@ Oregon,Envelopes,5,13
 Oregon,Bookcases,4,15
 Oregon,Tables,3,16
 Pennsylvania,Paper,1460,1
-Pennsylvania,Binders,1206,2
-Pennsylvania,Phones,1104,3
-Pennsylvania,Furnishings,902,4
+Pennsylvania,Binders,1211,2
+Pennsylvania,Phones,1107,3
+Pennsylvania,Furnishings,905,4
 Pennsylvania,Art,842,5
 Pennsylvania,Accessories,840,6
 Pennsylvania,Storage,712,7
 Pennsylvania,Appliances,577,8
-Pennsylvania,Labels,413,9
+Pennsylvania,Labels,417,9
 Pennsylvania,Chairs,394,10
 Pennsylvania,Machines,389,11
 Pennsylvania,Tables,319,12
@@ -548,15 +548,15 @@ Pennsylvania,Supplies,192,16
 Pennsylvania,Copiers,82,17
 Rhode Island,Paper,153,1
 Rhode Island,Binders,110,2
-Rhode Island,Phones,87,3
-Rhode Island,Furnishings,82,4
-Rhode Island,Storage,78,5
+Rhode Island,Storage,92,3
+Rhode Island,Phones,87,4
+Rhode Island,Furnishings,82,5
 Rhode Island,Accessories,69,6
-Rhode Island,Art,52,7
+Rhode Island,Art,55,7
 Rhode Island,Labels,47,8
+Rhode Island,Envelopes,44,9
 Rhode Island,Appliances,44,9
-Rhode Island,Chairs,42,10
-Rhode Island,Envelopes,40,11
+Rhode Island,Chairs,42,11
 Rhode Island,Machines,29,12
 Rhode Island,Fasteners,21,13
 Rhode Island,Bookcases,18,14
@@ -576,7 +576,7 @@ South Dakota,Tables,2,9
 South Dakota,Appliances,1,11
 South Dakota,Labels,1,11
 Tennessee,Paper,454,1
-Tennessee,Phones,300,2
+Tennessee,Phones,302,2
 Tennessee,Furnishings,296,3
 Tennessee,Binders,292,4
 Tennessee,Art,270,5
@@ -592,17 +592,17 @@ Tennessee,Envelopes,66,14
 Tennessee,Supplies,49,15
 Tennessee,Fasteners,33,16
 Tennessee,Copiers,19,17
-Texas,Paper,2605,1
+Texas,Paper,2608,1
 Texas,Furnishings,1934,2
 Texas,Binders,1873,3
-Texas,Phones,1705,4
+Texas,Phones,1709,4
 Texas,Accessories,1496,5
 Texas,Art,1368,6
-Texas,Storage,1322,7
-Texas,Chairs,871,8
-Texas,Appliances,839,9
-Texas,Labels,722,10
-Texas,Machines,715,11
+Texas,Storage,1338,7
+Texas,Chairs,875,8
+Texas,Appliances,845,9
+Texas,Machines,725,10
+Texas,Labels,722,11
 Texas,Tables,533,12
 Texas,Bookcases,505,13
 Texas,Envelopes,461,14
@@ -645,9 +645,9 @@ Virginia,Fasteners,105,16
 Virginia,Copiers,60,17
 Washington,Paper,1342,1
 Washington,Binders,1069,2
-Washington,Furnishings,892,3
+Washington,Furnishings,893,3
 Washington,Phones,796,4
-Washington,Art,789,5
+Washington,Art,793,5
 Washington,Accessories,595,6
 Washington,Storage,561,7
 Washington,Appliances,511,8
@@ -667,7 +667,7 @@ Wisconsin,Phones,151,4
 Wisconsin,Furnishings,141,5
 Wisconsin,Storage,109,6
 Wisconsin,Accessories,92,7
-Wisconsin,Chairs,67,8
+Wisconsin,Chairs,68,8
 Wisconsin,Tables,62,9
 Wisconsin,Appliances,60,10
 Wisconsin,Labels,55,11
