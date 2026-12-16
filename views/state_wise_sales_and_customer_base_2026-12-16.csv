@@ -1,13 +1,13 @@
 state,total_sales,total_customers
 Alabama,132984.0,90
 Arizona,556865.0,327
-Arkansas,93596.0,28
-California,4369872.0,2423
-Colorado,550812.0,305
-Connecticut,159347.0,101
+Arkansas,93855.0,29
+California,4379617.0,2434
+Colorado,551813.0,307
+Connecticut,160130.0,102
 Delaware,151396.0,85
 District of Columbia,29261.0,20
-Florida,794208.0,426
+Florida,794937.0,427
 Georgia,306358.0,191
 Illinois,1065822.0,607
 Indiana,246142.0,142
@@ -16,7 +16,7 @@ Kansas,52566.0,24
 Kentucky,432936.0,215
 Louisiana,117996.0,62
 Maryland,59468.0,36
-Massachusetts,275064.0,151
+Massachusetts,276096.0,152
 Michigan,374662.0,231
 Minnesota,316304.0,178
 Mississippi,126142.0,72
@@ -24,19 +24,19 @@ Missouri,150282.0,90
 Nebraska,20843.0,12
 Nevada,43372.0,25
 New Hampshire,62245.0,36
-New Jersey,353439.0,214
+New Jersey,354006.0,215
 New Mexico,48492.0,33
-New York,2165474.0,1266
+New York,2167178.0,1269
 North Carolina,661697.0,411
-Ohio,1031909.0,587
+Ohio,1032912.0,589
 Oklahoma,83582.0,47
 Oregon,81519.0,48
-Pennsylvania,1174532.0,684
-Rhode Island,101840.0,66
+Pennsylvania,1177682.0,686
+Rhode Island,103422.0,67
 South Dakota,19956.0,10
 Tennessee,333716.0,206
-Texas,2030296.0,1129
+Texas,2032494.0,1132
 Utah,105138.0,76
 Virginia,445985.0,250
-Washington,1053069.0,594
+Washington,1053650.0,595
 Wisconsin,155400.0,108
